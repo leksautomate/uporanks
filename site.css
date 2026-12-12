@@ -105,6 +105,7 @@ header { border-bottom: 1px solid var(--line); }
 .plan-columns { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8%; }
 .plan-columns h3 { color: var(--gold); font-size: 24px; }
 .plan-columns p { color: #d5d8df; max-width: 47ch; }
+.plan-columns strong { color: white; }
 .plans .text-link { margin-top: 32px; color: white; }
 .plans .text-link span { color: var(--gold); }
 .support { justify-content: space-between; gap: 30px; }
