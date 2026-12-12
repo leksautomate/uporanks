@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Billing, cancellations and support · UpoRanks</title>
+  <meta name="robots" content="index, follow">
+  <meta name="description" content="Manage your UpoRanks subscription, stop renewals, request removal of a saved card, restore access or contact support.">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; font-src 'self'; img-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none'">
+  <link rel="canonical" href="https://leksautomate.github.io/uporanks/billing/">
+  <link rel="icon" href="../assets/uporanks.png" type="image/png">
+  <link rel="stylesheet" href="../site.css">
+  <script defer src="billing.js"></script>
+</head>
+<body id="top">
+  <a class="skip" href="#billing">Skip to billing</a>
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="../"><img src="../assets/uporanks.png" width="36" height="36" alt="">UpoRanks</a>
+      <div class="links"><a href="../">Home</a><a href="../privacy/">Privacy</a><a href="#help">Contact support</a></div>
+    </div>
+  </header>
+  <main class="wrap" id="billing">
+    <div class="intro">
+      <h1>Billing &amp; support</h1>
+      <p>Manage your plan in Chrome or contact us from your purchase email. Stripe handles payments. UpoRanks never stores your card number.</p>
+    </div>
+    <div class="layout">
+      <nav aria-label="Billing sections">
+        <h2>On this page</h2>
+        <a href="#cancel">Cancel a subscription</a>
+        <a href="#card">Remove a saved card</a>
+        <a href="#plans">Trial &amp; purchase terms</a>
+        <a href="#help">Restore access &amp; support</a>
+      </nav>
+      <article>
+        <section id="cancel">
+          <h2>Cancel a subscription</h2>
+          <p>Open UpoRanks in the Chrome profile you used to pay. Choose <strong>Plans → Manage subscription</strong>, then confirm cancellation on the secure billing page. Check the end date shown there. Uninstalling the extension won’t stop a recurring charge.</p>
+          <button type="button" class="button" id="open-plans" hidden>Open UpoRanks Plans <span aria-hidden="true">↗</span></button>
+          <p role="status" id="status"></p>
+          <p>Lost access to the extension? <a href="mailto:Leksautomate@gmail.com?subject=Cancel%20my%20UpoRanks%20subscription%20and%20remove%20my%20saved%20card&amp;body=Please%20cancel%20my%20recurring%20UpoRanks%20plan%2C%20remove%20the%20saved%20payment%20method%20and%20confirm%20both%20by%20email.">Request cancellation and card removal by email</a>. Send the request from your purchase email and look for confirmation.</p>
+        </section>
+        <section id="card">
+          <h2>Remove a saved card</h2>
+          <p>Stopping renewals and removing a saved payment method are separate actions. In the billing portal, open <strong>Payment methods</strong> and choose <strong>Remove</strong> if available. An active subscription may require a replacement card first.</p>
+          <p>If that option is missing, send a removal request from your billing email. We can use that address to locate your payment record. Never send card numbers, security codes or passwords.</p>
+          <a class="text-link" href="mailto:Leksautomate@gmail.com?subject=Remove%20my%20saved%20UpoRanks%20card&amp;body=Please%20remove%20the%20saved%20payment%20method%20for%20my%20UpoRanks%20account%20and%20confirm%20by%20email.">Request card removal <span aria-hidden="true">↗</span></a>
+        </section>
+        <section id="plans">
+          <h2>Trial &amp; purchase terms</h2>
+          <p>Free includes public YouTube audits. The optional Pro trial runs for seven days and returns to Free unless you purchase a plan. AI services you connect may bill you separately.</p>
+          <p>Review the amount, currency and billing interval at checkout. Monthly or annual subscriptions renew until canceled. A Lifetime purchase is a one-time charge with no renewal to cancel.</p>
+        </section>
+        <section id="help">
+          <h2>Restore access &amp; support</h2>
+          <p>Choose <strong>Plans → Restore access</strong>, enter your purchase email and follow the sign-in link in your inbox. Return to Plans and select <strong>Refresh status</strong>.</p>
+          <p>For help, billing errors or refund requests, email <a href="mailto:Leksautomate@gmail.com?subject=UpoRanks%20support">Leksautomate@gmail.com</a> with your order reference, if available. Cancellation stops renewals. Ask separately about a refund for an existing charge.</p>
+        </section>
+      </article>
+    </div>
+  </main>
+  <footer class="wrap"><a href="../">UpoRanks</a><a href="../privacy/">Privacy policy</a><a href="#top">Back to top ↑</a></footer>
+</body>
+</html>

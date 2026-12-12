@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://leksautomate.github.io/uporanks/privacy/">
+  <meta name="referrer" content="no-referrer">
+  <meta name="description" content="How the UpoRanks Chrome extension handles YouTube lookups, saved work, AI requests and billing, and how to manage your data.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; font-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+  <title>Privacy policy · UpoRanks</title>
+  <link rel="icon" href="../assets/uporanks.png" type="image/png">
+  <link rel="stylesheet" href="../site.css">
+</head>
+<body id="top">
+  <a class="skip" href="#policy">Skip to policy</a>
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="../"><img src="../assets/uporanks.png" width="36" height="36" alt="">UpoRanks</a>
+      <div class="links"><a href="../">Home</a><a href="../billing/">Billing</a><a class="contact" href="#contact">Contact support</a></div>
+    </div>
+  </header>
+  <main class="wrap" id="policy">
+    <div class="intro">
+      <p class="effective">Effective <time datetime="2026-12-12">December 12, 2026</time></p>
+      <h1>Privacy policy</h1>
+      <p>UpoRanks helps you research public YouTube videos and plan your next upload. We don’t run a database of your searches, drafts or AI keys. Your saved work lives in Chrome. This policy explains what leaves your browser when you use a feature.</p>
+    </div>
+
+    <div class="layout">
+      <nav aria-label="Policy sections">
+        <h2>On this page</h2>
+        <a href="#youtube">Google &amp; YouTube</a>
+        <a href="#storage">Saved work</a>
+        <a href="#ai">AI providers</a>
+        <a href="#billing">Trials &amp; billing</a>
+        <a href="#sharing">Sharing &amp; security</a>
+        <a href="#controls">Manage your data</a>
+        <a href="#website">This website</a>
+        <a href="#contact">Contact &amp; changes</a>
+      </nav>
+      <article>
+        <section id="youtube">
+          <h2>Google &amp; YouTube</h2>
+          <p>UpoRanks uses YouTube API Services. When you select <strong>Look up</strong>, Chrome may ask you to sign in with Google and grant read-only YouTube access. Chrome manages the authorization token. Your Google password stays with Google.</p>
+          <p>The extension sends the video or channel identifier from your link, ID or handle and the authorization token directly to Google. It checks whether videos are public and displays public details such as titles, descriptions, tags, dates, view counts, likes, comment counts, channel statistics and recent uploads.</p>
+          <p>UpoRanks displays the results for the current audit. It does not save a copy of the results, send them to our servers or automatically share them with AI providers. It cannot publish videos, edit your channel or post comments with this permission.</p>
+          <p>Using UpoRanks means you agree to the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>. The <a href="https://policies.google.com/privacy">Google Privacy Policy</a> explains how Google processes your information.</p>
+        </section>
+        <section id="storage">
+          <h2>Saved work</h2>
+          <p>UpoRanks uses Chrome extension storage to keep your settings, policy acceptance, collections, saved links, keywords, notes and video briefs in your Chrome profile. It also saves your chosen AI provider, model and any provider API key you enter. Settings exports omit the API key. Chrome may keep an extension page address, including a lookup you entered in the top search bar, in browser history.</p>
+          <p>AI Studio keeps up to 50 recent generations, including inputs and results. AI Coach keeps up to 100 recent messages. Older entries roll off as new ones replace them. Other local work stays until you edit or delete it, clear the extension’s data or remove the extension.</p>
+        </section>
+        <section id="ai">
+          <h2>AI providers</h2>
+          <p>AI is optional. When you use it, UpoRanks sends the request directly to the provider or local service you configured. Chrome may ask you to allow access to that address. The request includes your selected model, relevant instructions and the provider API key, if configured.</p>
+          <ul>
+            <li><strong>AI Studio</strong> sends the information you enter for the selected writing task.</li>
+            <li><strong>AI Coach</strong> sends your message and recent conversation, up to 20 messages in total, to provide context.</li>
+            <li><strong>Research Board</strong> sends the item’s title, your notes and working title when you ask AI to draft a title and hook.</li>
+          </ul>
+          <p>Fetching models or testing the connection also contacts your provider. A connection test sends a short sample prompt. The provider’s own policies govern how it handles and retains the information it receives. Check those policies before including sensitive material.</p>
+        </section>
+        <section id="billing">
+          <h2>Trials &amp; billing</h2>
+          <p>Public audits are free. Our <a href="https://extensionpay.com/">licensing service</a> uses your purchase or trial email, a license identifier and your plan status to activate Pro and restore access. <a href="https://stripe.com/privacy">Stripe</a> processes payments and handles card details. UpoRanks does not store your card number or security code.</p>
+          <p>Chrome may sync your installation date, license identifier and license record across signed-in browsers. UpoRanks caches the billing email, plan, trial dates and access status locally. Billing providers may retain payment and transaction records for fraud prevention, disputes and legal obligations.</p>
+          <p>The optional seven-day trial returns to Free unless you purchase Pro. A Lifetime purchase is a single payment. AI providers may charge separately. See <a href="../billing/">billing and support</a> to manage a recurring plan, request card removal or ask about a refund.</p>
+        </section>
+        <section id="sharing">
+          <h2>Sharing &amp; security</h2>
+          <p>UpoRanks does not sell personal data, track your browsing history, serve ads or use Google data to train AI models. It uses information received from Google APIs only to provide the features you request. It does not share that information with advertisers, data brokers or payment providers.</p>
+          <p>UpoRanks follows the <a href="https://developer.chrome.com/docs/webstore/program-policies/limited-use">Chrome Web Store User Data Policy</a> and the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including their Limited Use requirements, when using or transferring information received from Google APIs.</p>
+          <p>Remote requests use HTTPS. A local AI service on your own computer may use HTTP. Protect access to your Chrome profile because it contains saved work and any provider key you choose to store.</p>
+        </section>
+        <section id="controls">
+          <h2>Manage your data</h2>
+          <ul>
+            <li><strong>Disconnect Google.</strong> Remove UpoRanks in your <a href="https://security.google.com/settings/security/permissions">Google Account permissions</a> to revoke access. In UpoRanks, <strong>Settings → Clear Chrome authorization cache</strong> clears the tokens cached by Chrome.</li>
+            <li><strong>Delete saved work.</strong> In Research Board, open <strong>More actions → Remove item</strong>. In AI Coach, select <strong>Clear</strong>. Settings also lets you clear cached lookups from earlier versions.</li>
+            <li><strong>Remove an AI key.</strong> Clear the API key field in provider settings and save. You can also revoke a key with its provider.</li>
+            <li><strong>Remove local data.</strong> Uninstalling UpoRanks clears the extension’s local storage in that profile, including AI Studio history. Separately delete any files you exported. Synced licensing data and records held by other providers may remain.</li>
+          </ul>
+          <p>To request access to, correction of or deletion of information held by the publisher, <a href="#contact">contact us</a>. We may need to verify your request. We keep support correspondence as needed to resolve your request and billing records as needed for licensing, legal obligations and disputes. Contact your AI provider about data it holds.</p>
+        </section>
+        <section id="website">
+          <h2>This website</h2>
+          <p>This site uses no analytics scripts, advertising trackers or cookies of its own. GitHub Pages hosts it and logs visitors’ IP addresses for security. See the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>.</p>
+          <p>If you choose to open UpoRanks from our billing page, that page asks the installed extension to open its Plans screen. The page receives no account, license or payment details. Google, Stripe and our licensing service may use cookies or similar technologies on their own sites for sign-in, security and checkout.</p>
+        </section>
+        <section id="contact">
+          <h2>Contact &amp; changes</h2>
+          <p>Email the UpoRanks publisher at <a href="mailto:Leksautomate@gmail.com">Leksautomate@gmail.com</a> for support, privacy questions, complaints or deletion requests. When you email us, we receive your address and message so we can respond. Keep passwords, access tokens, API keys and card numbers out of your message.</p>
+          <p>We’ll post changes here and update the effective date. If we need to use Google data for a new purpose, we’ll explain the change and ask for your consent first.</p>
+        </section>
+      </article>
+    </div>
+  </main>
+  <footer class="wrap"><a href="../">UpoRanks</a><a href="../billing/">Billing &amp; support</a><a href="#top">Back to top ↑</a></footer>
+</body>
+</html>
