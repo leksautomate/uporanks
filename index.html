@@ -3,15 +3,15 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>UpoRanks — YouTube research and video planning for Chrome</title>
-  <meta name="description" content="Check public YouTube videos and channels, sort recent uploads, save research and turn your notes into a video brief with UpoRanks for Chrome.">
+  <title>UpoRanks for YouTube — SEO, Outliers, Research &amp; AI</title>
+  <meta name="description" content="Chrome extension for YouTube creators: live SEO scorecards, VPH and outlier badges, keyword research, similar channels, bulk channel audits, and Studio translations using your own API keys.">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <meta name="referrer" content="no-referrer">
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; font-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
   <link rel="canonical" href="https://leksautomate.github.io/uporanks/">
-  <meta property="og:title" content="UpoRanks — YouTube research and video planning">
-  <meta property="og:description" content="Research videos, collect ideas and write a brief for your next upload in Chrome.">
-  <meta property="og:image" content="https://leksautomate.github.io/uporanks/assets/camera.webp">
+  <meta property="og:title" content="UpoRanks for YouTube — SEO, Outliers, Research &amp; AI">
+  <meta property="og:description" content="YouTube SEO scorecards, outlier discovery, similar channels, bulk channel audits, and BYOK AI inside Chrome.">
+  <meta property="og:image" content="https://leksautomate.github.io/uporanks/assets/shot-overview.png">
   <meta property="og:url" content="https://leksautomate.github.io/uporanks/">
   <meta property="og:type" content="website">
   <link rel="icon" type="image/png" href="assets/uporanks.png">
@@ -19,73 +19,280 @@
 </head>
 <body class="home" id="top">
   <a class="skip" href="#main">Skip to content</a>
+
   <header>
     <div class="wrap bar">
-      <a class="brand" href="./"><img src="assets/uporanks.png" width="36" height="36" alt="">UpoRanks</a>
+      <a class="brand" href="./"><img src="assets/uporanks.png" width="32" height="32" alt="">UpoRanks</a>
       <nav class="links" aria-label="Main">
-        <a href="#features">Features</a><a href="#plans">Plans</a><a href="privacy/">Privacy</a><a href="billing/">Billing &amp; support</a>
+        <a href="#on-youtube">On YouTube</a>
+        <a href="#research" class="hide-sm">Research</a>
+        <a href="#coach" class="hide-sm">AI Coach</a>
+        <a href="#pricing">Pricing</a>
+        <a href="billing/" class="hide-sm">Billing</a>
+        <a class="nav-install" href="https://chromewebstore.google.com/detail/chndombimogonelcbagfakkmdpciebjc" target="_blank" rel="noopener">Add to Chrome</a>
       </nav>
     </div>
   </header>
+
   <main id="main">
     <section class="hero">
-      <img class="hero-photo" src="assets/camera.webp" alt="A camera showing a hiker at sunset beside travel photos and a sketched storyboard" width="1402" height="1122" fetchpriority="high">
       <div class="wrap">
-        <div class="hero-copy">
-          <p class="eyebrow">YouTube research for Chrome</p>
-          <h1>What will you<br>film <em>next?</em></h1>
-          <p>Find a channel’s most viewed recent uploads, save the ideas that catch your eye and write a brief for your next video. All in Chrome.</p>
-          <div class="actions">
-            <a class="button" href="mailto:Leksautomate@gmail.com?subject=UpoRanks%20early%20access&amp;body=I%27d%20like%20to%20try%20UpoRanks%20for%20Chrome.">Request early access <span aria-hidden="true">↗</span></a>
-            <a class="text-link" href="#features">See how it works <span aria-hidden="true">↓</span></a>
+        <div class="hero-head">
+          <h1>YouTube SEO, outliers, and research inside Chrome.</h1>
+          <div class="hero-sub">
+            <p>Track your channel’s median views and breakout uploads, inspect any video’s SEO score right on YouTube, find similar channels, and translate in Studio — using your own API keys with no monthly AI credit caps.</p>
+            <div class="actions">
+              <a class="button" href="https://chromewebstore.google.com/detail/chndombimogonelcbagfakkmdpciebjc" target="_blank" rel="noopener">Add to Chrome</a>
+              <span class="hero-note">7-day free trial · US$99.99 Lifetime option</span>
+            </div>
           </div>
         </div>
+
+        <figure class="hero-shot">
+          <img src="assets/shot-overview.png" width="1280" height="800" fetchpriority="high" alt="UpoRanks Overview dashboard showing channel median views, last 30 uploads chart with 2x outlier bars highlighted in amber, subscribers, engagement, recent uploads, and direct links to YouTube Studio and Languages">
+        </figure>
       </div>
     </section>
-    <section class="wrap feature-flow" id="features">
-      <h2>From a video link to a filming plan</h2>
-      <div class="steps">
-        <div>
-          <h3>Check a video or channel</h3>
-          <p>Paste a YouTube link or @handle. See a video’s tags, views, likes and comment count, or filter a channel’s recent uploads by title and sort them by views.</p>
-        </div>
-        <div>
-          <h3>Collect your references</h3>
-          <p>Use the Research Board to group links, keywords and notes by project. Keep the source for each idea right beside your working title.</p>
-        </div>
-        <div>
-          <h3>Write the opening</h3>
-          <p>Draft a hook in your own words or ask your chosen AI provider for a starting point. Edit the brief and copy it with its sources when you’re ready to film.</p>
-        </div>
-      </div>
-    </section>
-    <section class="plans" id="plans">
+
+    <section class="block" id="on-youtube">
       <div class="wrap">
-        <h2>Free and Pro</h2>
-        <div class="plan-columns">
+        <div class="block-head">
           <div>
-            <h3>Free</h3>
-            <p>Look up public videos and channels, review tags and sort recent uploads. Sign in with Google to allow read-only YouTube access.</p>
+            <p class="kicker">Live on YouTube</p>
+            <h2>Scorecards, VPH, and tags right next to the video</h2>
           </div>
-          <div>
-            <h3>Pro</h3>
-            <p>Get the Research Board, AI Studio and AI Coach. Try Pro for seven days. The early-bird Lifetime offer is <strong>US$49.99 one-time</strong> while available. Your chosen AI provider may charge separately.</p>
-          </div>
+          <p>UpoRanks injects a lightweight scorecard on YouTube watch pages and VPH/outlier pills across feeds, so you can see why a video is taking off without leaving YouTube.</p>
         </div>
-        <a class="text-link" href="billing/">How billing and cancellation work <span aria-hidden="true">→</span></a>
+
+        <div class="shot-pair">
+          <article class="shot-card">
+            <figure>
+              <div class="shot-frame">
+                <img src="assets/shot-watch.png" width="1280" height="800" loading="lazy" alt="UpoRanks watch page overview panel on YouTube showing a 95 out of 100 SEO score, 1.7x channel median performance, 778 VPH, and masthead stats">
+              </div>
+              <figcaption>
+                <strong>Watch Page Overview &amp; Masthead Stats</strong>
+                See the 0–100 SEO score, views per hour, engagement rate, and how far a video outperforms its channel median — plus your own live channel numbers in the top bar.
+              </figcaption>
+            </figure>
+          </article>
+
+          <article class="shot-card">
+            <figure>
+              <div class="shot-frame">
+                <img src="assets/shot-seo.png" width="1280" height="800" loading="lazy" alt="UpoRanks watch page SEO tab on YouTube showing a 12 of 13 optimization checklist, target keyword input, and 21 copyable tags">
+              </div>
+              <figcaption>
+                <strong>SEO Checklist, Keyword Scorer &amp; Tag Copy</strong>
+                Test any target keyword against the video, inspect title/chapter/description signals, and copy individual tags or the full 500-character tag list in one click.
+              </figcaption>
+            </figure>
+          </article>
+        </div>
       </div>
     </section>
-    <section class="wrap support" id="support">
-      <div>
-        <h2>Get in touch</h2>
-        <p>UpoRanks is in early testing. Email us to ask for access or get help with the extension.</p>
+
+    <section class="block">
+      <div class="wrap">
+        <div class="shot-split">
+          <div>
+            <p class="kicker">Channel Pages &amp; Feeds</p>
+            <h2>Audit any channel directly on YouTube</h2>
+            <p>Open a competitor’s channel to see cumulative view growth, median views, upload pace, channel tags, and per-video VPH and outlier ratios right under every thumbnail.</p>
+            <ul>
+              <li><strong>Video Filters overlay:</strong> filter and sort channel or search results by views, VPH, duration, or age, and export to CSV.</li>
+              <li><strong>YouTube Studio tools:</strong> bulk translate video titles and descriptions across languages and draft comment replies directly in Studio.</li>
+              <li><strong>One-click full audit:</strong> jump straight from any YouTube channel into a 50–200 video breakdown in UpoRanks.</li>
+            </ul>
+          </div>
+          <div class="shot-frame">
+            <img src="assets/shot-channel.png" width="1280" height="800" loading="lazy" alt="UpoRanks channel sidebar on YouTube showing growth chart, median views, channel tags with Copy button, and per-video VPH and outlier badges">
+          </div>
+        </div>
       </div>
-      <a class="text-link" href="mailto:Leksautomate@gmail.com">Leksautomate@gmail.com <span aria-hidden="true">↗</span></a>
+    </section>
+
+    <section class="block" id="research">
+      <div class="wrap">
+        <div class="block-head">
+          <div>
+            <p class="kicker">Workspace &amp; Research</p>
+            <h2>Find lookalike channels, outliers, and catalog fixes</h2>
+          </div>
+          <p>Open the Side Panel or full-tab view for Keywords, Niche Outliers, Similar Channels, Competitors, Topic Gaps, Comment Miner, Rank History, Video Momentum, A/B Thumbnails, and AI Coach.</p>
+        </div>
+
+        <div class="shot-pair">
+          <article class="shot-card">
+            <figure>
+              <div class="shot-frame">
+                <img src="assets/shot-similar.png" width="1280" height="800" loading="lazy" alt="UpoRanks Similar Channels table showing matching peer YouTube channels ranked by topic overlap, subscribers, median views, and matching upload titles">
+              </div>
+              <figcaption>
+                <strong>Similar Channels &amp; Peer Discovery</strong>
+                Screen up to 50 peer channels with size, format (Long-form vs. Shorts), and activity filters, interactive topic chips, score breakdowns, Load More pagination, and one-click CSV export.
+              </figcaption>
+            </figure>
+          </article>
+
+          <article class="shot-card">
+            <figure>
+              <div class="shot-frame">
+                <img src="assets/shot-audit.png" width="1280" height="800" loading="lazy" alt="UpoRanks My Channel SEO audit showing 76 out of 100 average score, score distribution bars, common issues, and ranked quick wins">
+              </div>
+              <figcaption>
+                <strong>My Channel SEO &amp; Quick Wins</strong>
+                Scan 30 to 120 recent uploads at once to see your average SEO score, missing captions or chapters, and the exact fixes that lift your channel score fastest.
+              </figcaption>
+            </figure>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" id="coach">
+      <div class="wrap">
+        <div class="block-head">
+          <div>
+            <p class="kicker">AI Coach &amp; Tracking</p>
+            <h2>Clone proven competitor formats and track every rank move</h2>
+          </div>
+          <p>Instead of random generic ideas, UpoRanks grounds AI Coach in your real channel data, competitor winners, and tracked keywords.</p>
+        </div>
+
+        <div class="spec-grid">
+          <div class="spec-item">
+            <h3>Format-locked competitor ideas</h3>
+            <p>Pick a winning video from your tracked competitors or paste any title. AI Coach dissects the exact title formula, thumbnail tension, and 15-second hook — then generates 5 original ideas locked to that structure.</p>
+          </div>
+          <div class="spec-item">
+            <h3>Keyword Rank History with sparklines</h3>
+            <p>Monitor target search terms with daily background checks, Top-10 summary stats, rank delta badges, inline trend sparklines, and one-click links into Video SEO.</p>
+          </div>
+          <div class="spec-item">
+            <h3>Live quota &amp; active AI visibility</h3>
+            <p>Always see your daily YouTube Data API usage (out of 10,000 units) and whether you are running Local AI (Claude Code, Codex, Antigravity, Ollama) or a Third-party API.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" id="byok">
+      <div class="wrap">
+        <div class="block-head">
+          <div>
+            <p class="kicker">Architecture</p>
+            <h2>Bring your own keys. No credit caps, no cloud database.</h2>
+          </div>
+          <p>UpoRanks runs inside Chrome and talks directly to Google and whichever AI provider you choose — so you never pay a markup for AI credits.</p>
+        </div>
+
+        <div class="spec-grid">
+          <div class="spec-item">
+            <h3>Free YouTube Data API v3 key</h3>
+            <p>Google Cloud gives each project 10,000 free daily units. Settings walks you through creating a key in three steps with a one-click <strong>Test &amp; save key</strong> button — no Google OAuth sign-in required.</p>
+          </div>
+          <div class="spec-item">
+            <h3>Your choice of AI provider</h3>
+            <p>Works out of the box with Google Gemini’s free tier (<code>gemini-3.5-flash-lite</code>, <code>gemini-3.8-flash</code>, <code>gemini-3.6-flash</code>) with automatic fallback on 503 overload or 429 rate limits, plus OpenAI, Anthropic Claude, OpenRouter, DeepSeek, or local models.</p>
+          </div>
+          <div class="spec-item">
+            <h3>Local-first storage</h3>
+            <p>Your API keys, Research Board collections, tracked competitors, and AI Coach history stay inside Chrome storage on your device rather than on third-party servers.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" id="pricing">
+      <div class="wrap">
+        <div class="block-head">
+          <div>
+            <p class="kicker">Pricing</p>
+            <h2>Try it free for 7 days, or pay once and keep it</h2>
+          </div>
+          <p>Skip $20–$50/month subscriptions with capped AI credits. Pick flexible billing or lock in the Early-Bird Lifetime offer while available.</p>
+        </div>
+
+        <div class="plans-grid">
+          <div class="plan-col">
+            <span class="plan-label">Free</span>
+            <div class="plan-price"><b>$0</b><span>forever</span></div>
+            <p>Public lookups with your own YouTube Data API v3 key.</p>
+            <ul>
+              <li>Public video &amp; channel audits</li>
+              <li>Copy video tags and sort uploads</li>
+              <li>No Google sign-in required</li>
+            </ul>
+            <a class="button ghost" href="https://chromewebstore.google.com/detail/chndombimogonelcbagfakkmdpciebjc" target="_blank" rel="noopener">Install in Chrome</a>
+          </div>
+
+          <div class="plan-col">
+            <span class="plan-label">Monthly or Yearly</span>
+            <div class="plan-price"><b>Flexible</b><span>recurring</span></div>
+            <p>Full access to every overlay, research tool, and AI feature.</p>
+            <ul>
+              <li>7-day free trial (no card required)</li>
+              <li>Live YouTube overlays, filters &amp; badges</li>
+              <li>Keywords, Outliers, Similar Channels &amp; Bulk SEO</li>
+              <li>AI Coach &amp; YouTube Studio translator</li>
+              <li>Cancel anytime inside Plans</li>
+            </ul>
+            <a class="button ghost" href="https://chromewebstore.google.com/detail/chndombimogonelcbagfakkmdpciebjc" target="_blank" rel="noopener">Start 7-Day Trial</a>
+          </div>
+
+          <div class="plan-col lifetime">
+            <span class="plan-label">Early-Bird Lifetime</span>
+            <div class="plan-price"><b>US$99.99</b><span>one-time</span></div>
+            <p>One payment for ongoing full access — no renewal fees.</p>
+            <ul>
+              <li>Every tool in Full Access included</li>
+              <li>No recurring monthly or annual charges</li>
+              <li>Unlimited BYOK AI &amp; local model support</li>
+              <li>Restore access across Chrome profiles anytime</li>
+            </ul>
+            <a class="button" href="https://chromewebstore.google.com/detail/chndombimogonelcbagfakkmdpciebjc" target="_blank" rel="noopener">Add UpoRanks to Chrome</a>
+          </div>
+        </div>
+
+        <div class="plans-meta">
+          <span>Payments handled securely via ExtensionPay &amp; Stripe. AI providers you connect may bill separately.</span>
+          <a class="text-link" href="billing/">Manage billing or restore access</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" id="faq">
+      <div class="wrap">
+        <p class="kicker">Questions</p>
+        <div class="qa-grid">
+          <div>
+            <h3>Does the YouTube Data API key cost money?</h3>
+            <p>No. Google Cloud includes 10,000 free daily units per project, which is more than enough for daily video audits, channel scans, and keyword research.</p>
+          </div>
+          <div>
+            <h3>Can I use AI without paying for an API plan?</h3>
+            <p>Yes. Connect a free Google AI Studio key (choosing any free-tier Flash or Flash-Lite model with automatic 503/429 fallback) or run a local model with Ollama, LM Studio, or local CLI agents.</p>
+          </div>
+          <div>
+            <h3>Where are my keys and saved research stored?</h3>
+            <p>Locally in Chrome storage on your computer. Settings exports strip API keys automatically, and UpoRanks never sells user data or requires Google OAuth.</p>
+          </div>
+          <div>
+            <h3>How do cancellations and license restores work?</h3>
+            <p>Both are self-serve inside Chrome under <strong>Plans</strong> — select <strong>Manage or cancel subscription</strong> to stop renewals, or <strong>Restore access</strong> with your purchase email on another machine.</p>
+          </div>
+        </div>
+      </div>
     </section>
   </main>
+
   <footer class="wrap">
-    <a class="brand" href="#top"><img src="assets/uporanks.png" width="28" height="28" alt="">UpoRanks</a>
-    <a href="privacy/">Privacy policy</a><a href="terms/">Terms of Service</a><a href="billing/">Manage billing</a>
+    <a href="#top">UpoRanks</a>
+    <a href="privacy/">Privacy policy</a>
+    <a href="terms/">Terms of Service</a>
+    <a href="billing/">Billing &amp; support</a>
+    <a href="mailto:Leksautomate@gmail.com">Leksautomate@gmail.com</a>
   </footer>
 </body>
 </html>

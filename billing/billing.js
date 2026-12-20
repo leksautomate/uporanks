@@ -9,9 +9,9 @@ openPlans.addEventListener('click', async () => {
     const response = await window.chrome?.runtime?.sendMessage?.(extensionId, { type: 'openUpoRanksPlans' });
     statusLine.textContent = response?.opened
       ? 'Plans opened in a new tab. Confirm any billing changes there.'
-      : 'Open the UpoRanks extension in Chrome and select Plans, or use the email link below.';
+      : 'Open the UpoRanks extension in Chrome and select Plans.';
   } catch {
-    statusLine.textContent = 'Couldn’t reach UpoRanks in this browser. Open Plans in the extension or use the email link below.';
+    statusLine.textContent = 'Couldn’t reach UpoRanks in this browser. Open Plans in the extension.';
   } finally {
     openPlans.disabled = false;
   }
